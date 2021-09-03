@@ -11,6 +11,7 @@ En cas d'interrogation spécifique, ou simplement , vous pouvez contacter direct
 
 # Questions fréquentes
 Sujets:
+-[Critères d'éligibilité des porteurs](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-porteurs)
 - [Critères d'éligibilité des projets](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-projets)
 
 ### [Critères d'éligibilité des porteurs](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-porteurs)
