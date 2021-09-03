@@ -14,6 +14,7 @@ Sujets:
 -[Critères d'éligibilité des porteurs](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-porteurs)
 - [Critères d'éligibilité des projets](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-projets)
 - [Dépenses éligibles](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#d%C3%A9penses-%C3%A9ligibles)
+- [Candidature et sélection](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#candidature-et-s%C3%A9lection)
 
 ### [Critères d'éligibilité des porteurs](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-porteurs)
 
@@ -266,7 +267,7 @@ _Un projet de formation en lui-même ne peut être pris en charge via les appels
 _Cependant, si la formation est intégrée à projet, c'est-à-dire que les coûts de formation sont inclus dans le budget global, alors cette formation est éligible au fonds._
 
 
-### Candidature et sélection
+### [Candidature et sélection](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#candidature-et-s%C3%A9lection)
 
 1. **Dépôt de candidature : Où déposer sa candidature ?**
 
