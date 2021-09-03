@@ -12,10 +12,10 @@ En cas d'interrogation spécifique, ou simplement , vous pouvez contacter direct
 # Questions fréquentes
 Sujets:
 
--[Critères d'éligibilité des porteurs](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-porteurs)
-- [Critères d'éligibilité des projets](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-projets)
-- [Dépenses éligibles](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#d%C3%A9penses-%C3%A9ligibles)
-- [Candidature et sélection](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#candidature-et-s%C3%A9lection)
+* [Critères d'éligibilité des porteurs](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-porteurs)
+* [Critères d'éligibilité des projets](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-projets)
+* [Dépenses éligibles](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#d%C3%A9penses-%C3%A9ligibles)
+* [Candidature et sélection](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#candidature-et-s%C3%A9lection)
 
 ### [Critères d'éligibilité des porteurs](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-porteurs)
 
