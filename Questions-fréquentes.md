@@ -13,6 +13,7 @@ En cas d'interrogation spécifique, ou simplement , vous pouvez contacter direct
 Sujets:
 -[Critères d'éligibilité des porteurs](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-porteurs)
 - [Critères d'éligibilité des projets](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-projets)
+- [Dépenses éligibles](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#d%C3%A9penses-%C3%A9ligibles)
 
 ### [Critères d'éligibilité des porteurs](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-porteurs)
 
@@ -199,7 +200,7 @@ _Oui, si le projet de refonte démontre d'améliorations significative pour les 
 _Oui, charge au candidat de convaincre sur la viabilité du projet. Cela dépend des appels à projets, et risque d'être moins priorisé que des projets plus avancés._
 
 
-### Dépenses éligibles
+### [Dépenses éligibles](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#d%C3%A9penses-%C3%A9ligibles)
 
 1. **Matériel : Les achats de matériel sont-ils subventionnés par France Relance ?**
 
