@@ -16,6 +16,7 @@ Sujets:
 * [Critères d'éligibilité des projets](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-projets)
 * [Dépenses éligibles](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#d%C3%A9penses-%C3%A9ligibles)
 * [Candidature et sélection](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#candidature-et-s%C3%A9lection)
+* [Versement](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#versement)
 
 ### [Critères d'éligibilité des porteurs](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#crit%C3%A8res-d%C3%A9ligibilit%C3%A9-des-porteurs)
 
@@ -309,7 +310,7 @@ _L'évaluation des candidatures se fait par un comité réunissant des experts d
 _Le jury est composé d'experts techniques de la DINUM, et de représentants de collectivités territoriales ainsi que de la DITP et ANCT._
 
 
-### Versement
+### [Versement](https://github.com/TransfoNumTerritoires/FAQ/wiki/Questions-fr%C3%A9quentes#versement)
 
 1. **Modalités de versement : Quelles sont les modalités de versement des subventions attribuées ? Le financement peut-il s'échelonner sur plusieurs années ?**
 
